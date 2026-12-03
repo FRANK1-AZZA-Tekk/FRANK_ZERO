@@ -21,3 +21,5 @@ Passo manual: Settings → Danger Zone → Archive repository (API pode estar bl
 
 Não use este repo para features novas.
 
+
+**Não deletar.** Preferir GitHub Archive (Unarchive = rollback).
